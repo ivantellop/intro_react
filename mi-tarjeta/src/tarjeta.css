@@ -1,0 +1,22 @@
+/* src/Tarjeta.css */
+.tarjeta-container {
+  border: 1px solid #ccc;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+.tarjeta-titulo {
+  color: #333;
+}
+
+.tarjeta-profesion {
+  color: #555;
+  font-size: 1.1em;
+}
+
+.tarjeta-mensaje {
+  color: #777;
+}
